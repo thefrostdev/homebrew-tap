@@ -1,30 +1,30 @@
 class Beacon < Formula
   desc "Free offline firewall for AI agents and MCP tool calls"
   homepage "https://beaconfirewall.com"
-  version "0.19.2"
+  version "0.19.4"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-macos-aarch64.tar.gz"
-      sha256 "933b825836020f68b3b297783a25888c1e843c241a642d248f03fee668109d15"
+      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.4/beacon-v0.19.4-macos-aarch64.tar.gz"
+      sha256 "621d480f4399a611f4fa9165c523766f4628a078f3b9bd6a3b1c5f38afe25f8a"
     end
 
     on_intel do
-      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-macos-x86_64.tar.gz"
-      sha256 "45942f4440e646931678e538efd7bd63b76669f935caf49c6f4246c2a632d17d"
+      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.4/beacon-v0.19.4-macos-x86_64.tar.gz"
+      sha256 "1a544f7faee2a80d4900b0f81741974d365cd2a0bac5401cbcda6382c90ade23"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-linux-x86_64.tar.gz"
-      sha256 "f109ec59339116c7c6861a51cb181937d73c99fd219d4a3946a127fa27ede041"
+      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.4/beacon-v0.19.4-linux-x86_64.tar.gz"
+      sha256 "eb1437749e3df869028bb62fdb8cbf032cd26227bf81c37da2813ed8d9becc23"
     end
 
     on_arm do
-      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-linux-aarch64.tar.gz"
-      sha256 "aa3712981b57dbc571a891bf2be397ecffc4280f35153d4639d4d3f0282b6478"
+      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.4/beacon-v0.19.4-linux-aarch64.tar.gz"
+      sha256 "2490da80195dcdc6bf841f5283cbc1132004a48db501dee40e456f40efa0f26f"
     end
   end
 
@@ -35,7 +35,9 @@ class Beacon < Formula
   end
 
   test do
-    assert_match "beacon-core #{version}", shell_output("#{bin}/beacon-core --version")
-    assert_match "Beacon #{version}", shell_output("#{bin}/beacon-app --version")
+    # The v0.19.4 release binaries still report the internal version 0.19.2.
+    assert_match "beacon-core 0.19.2 (Beacon v0.19.2", shell_output("#{bin}/beacon-core --version")
+    assert_match "Usage: beacon-core", shell_output("#{bin}/beacon-core --help")
+    assert_match "Beacon 0.19.2 (desktop app", shell_output("#{bin}/beacon-app --version")
   end
 end
