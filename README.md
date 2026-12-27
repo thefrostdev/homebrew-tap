@@ -25,6 +25,8 @@ Check the installed version:
 beacon-core --version
 ```
 
+This tap installs [Beacon Firewall v0.19.4](https://github.com/thefrostdev/beacon/releases/tag/v0.19.4). The binaries in this release report the internal engine version `0.19.2` when you run `beacon-core --version`. Run `brew list --versions beacon` to see the installed Homebrew package version.
+
 ## Upgrade or uninstall
 
 ```bash
