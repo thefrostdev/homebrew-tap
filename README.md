@@ -32,4 +32,4 @@ brew upgrade thefrostdev/tap/beacon
 brew uninstall thefrostdev/tap/beacon
 ```
 
-The Beacon Firewall engine is free to use for individual developers. See the [Beacon Firewall License](https://github.com/thefrostdev/beacon/blob/main/LICENSE) for details.
+Beacon Firewall is 100% open source under the [GNU AGPL-3.0 licence](https://github.com/thefrostdev/beacon/blob/main/LICENSE). The full Rust engine and desktop app source are at [github.com/thefrostdev/beacon](https://github.com/thefrostdev/beacon). The wrapper scripts and templates in `integrations/` and `test-kit/` are separately licensed under the MIT License, and commercial licences are described in [LICENSE-COMMERCIAL.md](https://github.com/thefrostdev/beacon/blob/main/LICENSE-COMMERCIAL.md).
