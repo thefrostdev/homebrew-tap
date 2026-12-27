@@ -19,12 +19,12 @@ class Beacon < Formula
   on_linux do
     on_intel do
       url "https://github.com/thefrostdev/beacon/releases/download/v0.19.4/beacon-v0.19.4-linux-x86_64.tar.gz"
-      sha256 "eb1437749e3df869028bb62fdb8cbf032cd26227bf81c37da2813ed8d9becc23"
+      sha256 "88c2ae4c2d15bf2ba2f70889baf61ef0fa3082eaa8ae4662dee7d7fb4aab35d9"
     end
 
     on_arm do
       url "https://github.com/thefrostdev/beacon/releases/download/v0.19.4/beacon-v0.19.4-linux-aarch64.tar.gz"
-      sha256 "2490da80195dcdc6bf841f5283cbc1132004a48db501dee40e456f40efa0f26f"
+      sha256 "b4cd1c3a75484337f8a03928fa50817bd2186b6904d678b4a71614f24d49c7b6"
     end
   end
 
