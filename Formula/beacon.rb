@@ -1,18 +1,18 @@
 class Beacon < Formula
   desc "Free offline firewall for AI agents and MCP tool calls"
   homepage "https://beaconfirewall.com"
-  version "0.19.1"
+  version "0.19.2"
   license :cannot_represent
 
   on_linux do
     on_intel do
-      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.1/beacon-v0.19.1-linux-x86_64.tar.gz"
-      sha256 "820ab181f5431926dc1aa007c34b3890b6ef78567c2deeff7ed16f3cc923d2e4"
+      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-linux-x86_64.tar.gz"
+      sha256 "12e9e42e17313f48115fc0d7aae2cc36c340dd3e080d04407f4317599a1438d5"
     end
 
     on_arm do
-      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.1/beacon-v0.19.1-linux-aarch64.tar.gz"
-      sha256 "ea7e8e4c90bf922574c42b5a714831fdd188d0345832c2fc0996430ba665f12f"
+      url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-linux-aarch64.tar.gz"
+      sha256 "681f1e165fbb505087375e7bc021e050df7200fba28231989753ff0d13dba9be"
     end
   end
 
