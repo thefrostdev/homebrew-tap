@@ -7,24 +7,24 @@ class Beacon < Formula
   on_macos do
     on_arm do
       url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-macos-aarch64.tar.gz"
-      sha256 "d716c9a82481224b4cef6cdbf2ef9f614103059393e110fc174a2560837ad70a"
+      sha256 "933b825836020f68b3b297783a25888c1e843c241a642d248f03fee668109d15"
     end
 
     on_intel do
       url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-macos-x86_64.tar.gz"
-      sha256 "3f28b757d7ef19febcd7a971b445bcac9fe3d1c2c6483a030318a85ee7bbc2f0"
+      sha256 "45942f4440e646931678e538efd7bd63b76669f935caf49c6f4246c2a632d17d"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-linux-x86_64.tar.gz"
-      sha256 "12e9e42e17313f48115fc0d7aae2cc36c340dd3e080d04407f4317599a1438d5"
+      sha256 "f109ec59339116c7c6861a51cb181937d73c99fd219d4a3946a127fa27ede041"
     end
 
     on_arm do
       url "https://github.com/thefrostdev/beacon/releases/download/v0.19.2/beacon-v0.19.2-linux-aarch64.tar.gz"
-      sha256 "681f1e165fbb505087375e7bc021e050df7200fba28231989753ff0d13dba9be"
+      sha256 "aa3712981b57dbc571a891bf2be397ecffc4280f35153d4639d4d3f0282b6478"
     end
   end
 
